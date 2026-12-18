@@ -14,10 +14,10 @@ authors = [{ name = "Paul Clas", email = "clas.paul@gmail.com" }]
 keywords = ["ai-agents", "authorization", "oauth", "delegated-authority", "open-banking"]
 classifiers = ["Development Status :: 2 - Pre-Alpha", "Intended Audience :: Developers", "Topic :: Security", "Topic :: Office/Business :: Financial"]
 dependencies = [
-  "fastapi==0.165.0",
-  "uvicorn[standard]==0.54.0",
+  "fastapi==0.168.1",
+  "uvicorn[standard]==0.57.0",
   "pydantic==2.14.4",
-  "sqlalchemy==2.1.9",
+  "sqlalchemy==2.1.10",
   "alembic==1.20.1",
   "rdflib==7.6.0",
   "pyshacl==0.40.2",
@@ -30,8 +30,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-postgres = ["psycopg[binary]==3.3.9"]
-dev = ["pytest==9.2.0", "hypothesis==6.170.17", "ruff==0.17.6", "pytest-cov==7.1.0", "pip-audit==2.10.1"]
+postgres = ["psycopg[binary]==3.3.10"]
+dev = ["pytest==9.2.0", "hypothesis==6.173.3", "ruff==0.17.7", "pytest-cov==7.1.0", "pip-audit==2.10.1"]
 
 [tool.setuptools.packages.find]
 where = ["apps/api"]
